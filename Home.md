@@ -1,8 +1,8 @@
 Welcome to the Obsewhere wiki!
 # Obsewhere Dev Documentation
-This wiki is dedicated to Joomla/PHP Developpers that are involved in developping Obsewhere Extensions.
+This wiki is dedicated to **Joomla/PHP Developpers** that are involved in **developping Obsewhere Extensions**.
 
-If you are looking for Obsewhere User documentation, see our public web site https://www.obsewhere.com
+If you are looking for **Obsewhere User documentation**, see our public web site https://www.obsewhere.com
 
 
 ## Obsewhere API
