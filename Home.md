@@ -7,7 +7,7 @@ If you are looking for **Obsewhere User documentation**, see our public web site
 
 ## Obsewhere API
 To begin developpment on Obsewhere, you have to understand some features :
-- Obsewhere Extensions are Joomla plugins
+- Obsewhere Extensions (Observers, Actions) are Joomla plugins
 - you have to follow our API rules to developp a compatible plugin for Obsewhere
 
 
