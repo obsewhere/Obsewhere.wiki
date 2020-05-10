@@ -13,3 +13,4 @@ To begin developpment on Obsewhere, you have to understand some features :
 
 For an introduction on **the Obsewhere API**, see our Web site documentation https://www.obsewhere.com/fr/api
 
+examples to come...
